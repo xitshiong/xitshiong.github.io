@@ -13,9 +13,10 @@ them works without a server-side SPA rewrite. `404.html` keeps the portfolio's
 own not-found page available for unknown URLs.
 
 To publish an update, run `npm ci`, `npm run check` and `npm run build` in the
-source repository, replace the static bundle here, and regenerate the project
-and section entry files. Keep `.nojekyll`, `404.html`, the direct-route entries,
-and third-party notices when replacing the bundle. Merging into `main` publishes
+source repository and replace the static bundle here with the complete `dist/`
+output; the build generates project/section entries and notices automatically.
+Keep `.nojekyll`, `404.html`, the direct-route entries, and third-party notices.
+Merging into `main` publishes
 the update through GitHub Pages.
 
 Third-party attribution is in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
